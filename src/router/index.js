@@ -1,8 +1,13 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import Inicio from '@/views/web/Inicio.vue'
+import Login from '@/views/auth/Login.vue'
 
 const routes = [
-  { path: '/', component: Inicio }
+  { path: '/', component: Inicio },
+  {
+    path: "/auth/login",
+    component: Login
+  }
 ]
 
 const router = createRouter({

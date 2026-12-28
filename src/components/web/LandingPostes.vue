@@ -10,7 +10,7 @@ const productos = [
   <div class="landing">
     <header class="barra">
       <span class="marca">PosteLuz</span>
-      <RouterLink to="/login" class="btn-login">Iniciar sesión</RouterLink>
+      <RouterLink to="/auth/login" class="btn-login">Iniciar sesión</RouterLink>
     </header>
 
     <section class="hero">
